@@ -1,6 +1,6 @@
 cask "cubby" do
-  version "1.2"
-  sha256 "6f4318da27ab9a99cb3571167e44b096ec2f59710f108675006efce21893f00e"
+  version "1.3"
+  sha256 "b5b5b9e86f4680f2707ec1654c6ffeb2f2990ed75e4a775cb6bab9b8fd3f55ed"
 
   url "https://github.com/hammadmo/Cubby/releases/download/v#{version}/Cubby.zip"
   name "Cubby"
