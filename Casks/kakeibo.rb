@@ -1,6 +1,6 @@
 cask "kakeibo" do
-  version "0.3.7"
-  sha256 "84988a0ef2fa2f49822b32ae46d9f15b647e05b5f321f022504920151fa73629"
+  version "0.3.8"
+  sha256 "bc4a133e5db743c05d6ed800803ac18756417d3e14338a5cc3471f2e6516f27e"
 
   url "https://github.com/hammadmo/kakeibo/releases/download/v#{version}/Kakeibo-#{version}.zip"
   name "Kakeibo"
